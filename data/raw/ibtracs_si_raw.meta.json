@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-07T14:22:46.509966+00:00",
+  "fetched_at": "2026-12-14T20:08:38.798698+00:00",
   "source": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.SI.list.v04r01.csv",
-  "row_count": 171118,
-  "sha256": "ee397458769fd1e13a5721786b24a7f29fa783bdf49034c00e5336314e3186a7"
+  "row_count": 171216,
+  "sha256": "a5959b412be46fad1d777380ede8cfe6634d065fe19e2bec3782c45d1589b636"
 }
